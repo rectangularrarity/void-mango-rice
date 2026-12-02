@@ -1,0 +1,165 @@
+config_version = 20
+
+[bar.default]
+end = [
+    "bar",
+    "media",
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
+start = [ "launcher", "wallpaper", "workspaces", "audio_visualizer", "temp", "group:g1" ]
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "ram", "cpu" ]
+    opacity = 1.0
+    padding = 6.0
+
+[calendar]
+enabled = true
+
+[dock]
+enabled = true
+reserve_space = false
+show_dots = true
+smart_auto_hide = true
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@WL-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 469.0
+    cy = 830.0
+    output = "WL-1"
+    placement_height = 1012.0
+    placement_width = 937.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = [ "samuelskovbakke/calculator-plus", "yuuto/calculator" ]
+
+[shell]
+font_family = "Cantarell"
+
+    [shell.animation]
+    speed = 0.7500000111758709
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "dark"
+shell_mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "soft"
+
+    [theme.templates]
+    builtin_ids = [ "alacritty", "btop", "cava", "niri" ]
+    community_ids = [ "opencode", "pywalfox", "discord", "obsidian", "vscode", "prismlauncher", "steam", "fastfetch" ]
+
+[wallpaper]
+transition_on_startup = true
+
+    [wallpaper.default]
+    path = "@HOME@/Pictures/Ned/Ned-Forest-4K.png"
+
+    [wallpaper.last]
+    path = "@HOME@/Pictures/Ned/Ned-Forest-4K.png"
+
+    [wallpaper.monitors.eDP-1]
+    path = "@HOME@/Pictures/Ned/Ned-Forest-4K.png"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "@HOME@/Pictures/Ned/Ned-Forest-4K.png"
+    theme_mode = "dark"
+    wallpaper_scheme = "soft"
+
+[widget.audio_visualizer]
+bands = 33
+centered = false
+color_1 = "secondary"
+color_2 = "secondary_container"
+mirrored = false
+show_when_idle = true
+width = 194
+
+[widget.bar]
+type = "yuuto/calculator:bar"
+
+[widget.temp]
+show_glyph = false
+stat = "gpu_temp"
+visualization = "graph"

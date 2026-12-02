@@ -1,0 +1,30 @@
+# Void packages used by this rice.
+# Install with: ./install.sh --packages
+# (or: sudo xbps-install -Sy $(grep -v '^#' packages.txt))
+
+# compositor + shell
+mangowc
+noctalia
+
+# launcher + terminal
+fuzzel
+alacritty
+
+# rice extras
+cava
+btop
+brightnessctl
+libnotify
+
+# audio
+pipewire
+wireplumber
+
+# portals / auth
+xdg-desktop-portal
+xdg-desktop-portal-wlr
+polkit
+dbus
+
+# power keybinds
+cpupower
