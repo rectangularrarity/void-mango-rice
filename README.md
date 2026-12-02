@@ -8,6 +8,8 @@ dark palette.
 Tested on **Void Linux** with `mangowc` 0.18.x. The install script copies files
 into `$HOME`, backs up whatever it replaces, and can be re-run safely.
 
+![Desktop](screenshots/desktop.png)
+
 ## What's inside
 
 | Path | What it is |
@@ -19,6 +21,7 @@ into `$HOME`, backs up whatever it replaces, and can be re-run safely.
 | `config/btop/` | btop config + theme |
 | `localstate/noctalia/` | Noctalia settings (bar, dock, theme, wallpaper) |
 | `pictures/Ned/` | wallpapers (the rice is themed from `Ned-Forest-4K.png`) |
+| `screenshots/` | desktop screenshot used in this README |
 | `packages.txt` | Void packages used by the rice |
 | `install.sh` | installer / uninstaller |
 
